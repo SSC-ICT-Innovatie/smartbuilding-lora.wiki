@@ -4,3 +4,8 @@
 [Benodigdheden](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Chirpstack-Benodigdheden)  
 Cisco LoRaWAN Gateway installatie  
 Server installatie
+## Actility Thingpark
+Algemeen  
+Benodigdheden  
+Cisco LoRaWAN Gateway installatie  
+Server installatie
