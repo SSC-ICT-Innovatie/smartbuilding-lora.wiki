@@ -1,3 +1,4 @@
 ### [Home](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki)
 ### Chirpstack
-[Algemeen](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Chirpstack)                                                          [Benodigdheden](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Chirpstack-Benodigdheden)
+[Algemeen](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Chirpstack)
+[Benodigdheden](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Chirpstack-Benodigdheden)
