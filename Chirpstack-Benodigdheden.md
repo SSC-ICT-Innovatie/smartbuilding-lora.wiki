@@ -16,3 +16,5 @@ De volgende sensoren heeft Innovatie getest:
 
 * [Elsys ERS Desk](https://www.elsys.se/en/lora-ers-desk/)
 * [LilyGO TTGO LoRa32 868MHz ESP32](https://www.tinytronics.nl/shop/nl/platforms/ttgo/lilygo-ttgo-lora32-868mhz-esp32)
+
+### Volgende stap -> [Cisco LoRaWAN Gateway](https://github.com/SSC-ICT-Innovatie/smartbuilding-lora/wiki/Cisco-LoRaWAN-Gateway)
