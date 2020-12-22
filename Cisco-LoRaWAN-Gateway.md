@@ -18,3 +18,32 @@ Als laatste is er [Cisco Console kabel](https://www.startech.com/nl-nl/kabels/ic
 > Deze kabel komt veel voor en ligt nog vaak ergens tussen dus check eerst even of er ergens nog 1 ligt voordat deze aangeschaft wordt
 
 ## Configuratie
+
+Om commands te kunnen uitvoeren op de Cisco Gateway moet je het volgende command invoeren:
+
+`enable`
+
+Vervolgens moet je de versie controleren van de Cisco Gateway. Deze moet minimaal 2.1.x zijn of hoger:
+
+`show version`
+
+Is dit niet het geval dan moet de Cisco Gateway eerst geüpdatet worden via de volgende manier:
+
+* Bereid een USB voor met het FAT32 bestandstype
+* Zet daarop de nieuwe versie voor de Cisco Gateway vb: >= ixm_mdm_i_k9-2.1.0.2.tar
+* Plaats de USB in de Cisco Gateway
+
+Vervolgens moeten we weer commands uitvoeren:
+
+`usb enable`
+
+`cd usb:/`
+
+`dir`
+> Check of het juiste bestand hier staat
+
+Hierna kan je de upgrade uitvoeren:
+
+`archive download-sw firmware /normal /save-reload ixm_mdm_i_k9-2.1.0.2.tar.gz`
+
+
