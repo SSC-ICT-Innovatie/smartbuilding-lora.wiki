@@ -19,6 +19,7 @@ Als laatste is er [Cisco Console kabel](https://www.startech.com/nl-nl/kabels/ic
 
 ## Configuratie
 
+### Algemeen
 Om commands te kunnen uitvoeren op de Cisco Gateway moet je het volgende command invoeren:
 
 `enable`
@@ -27,6 +28,7 @@ Vervolgens moet je de versie controleren van de Cisco Gateway. Deze moet minimaa
 
 `show version`
 
+### Upgraden
 Is dit niet het geval dan moet de Cisco Gateway eerst geüpdatet worden via de volgende manier:
 
 * Bereid een USB voor met het FAT32 bestandstype
@@ -45,5 +47,71 @@ Vervolgens moeten we weer commands uitvoeren:
 Hierna kan je de upgrade uitvoeren:
 
 `archive download-sw firmware /normal /save-reload ixm_mdm_i_k9-2.1.0.2.tar.gz`
+> Check na de installatie van de update of de versie klopt met:
 
+`show version`
+
+`#Output
+insert output <- TODO`
+
+### Configuratie
+Nadat de upgrade is voltooid kunnen we weer verder gaan met het configureren van de Cisco Gateway:
+
+`configure terminal`
+
+`interface FastEthernet 0/1`
+
+`ip address dhcp`
+
+`description Ethernet`
+
+`exit`
+
+`gps ubx enable`
+
+`exit`
+
+`copy running-config startup-config`
+
+> Nu moeten we even controleren of de gps ubx enable ook echt gelukt is. Dit doen we met het volgende commando:
+
+`show radio`
+
+`insert output <- TODO`
+
+Mocht het niet enabled zijn voer dan de volgende commando's uit:
+
+`configure terminal`
+
+`no radio off`
+
+`exit`
+
+`copy running-config startup-config`
+
+Nu kunnen we weer verder voor de verdere configuratie:
+
+`configure terminal`
+
+`common-packet-forwarder profile`
+
+`antenna 1 omni gain 4.3 loss 0.1`
+
+> Hier kan je een getal kiezen naar eigen keuzen deze moet je wel onthouden
+`gatewayid <GATEWAYID>`
+
+`gps enable`
+
+>Hier moet het IP adres ingevuld worden van de Chirpstack server en de standaard port is 3001
+`ipaddr <IP> port <PORT>`
+
+`cpf enable`
+
+`exit`
+
+`exit`
+
+`copy running-config startup-config`
+
+Als alle stappen zijn gelukt dan zal de Cisco Gateway een connectie maken met de Chirpstack server.
 
